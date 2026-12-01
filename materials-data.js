@@ -5038,14 +5038,94 @@ window.CARBON_MATERIALS = [
     "tests": "XPS/Raman/TEM/BET 或原文关键结构证据；RRDE；H2O2 化学定量；H2O2 分解/歧化测试。",
     "risk": "该条目由自动检索加入，进入正式实验前需要人工复核全文、样品纯度和二电子 ORR 相关性。",
     "action": "自动新增，人工复核"
+  },
+  {
+    "priority": "P0",
+    "rank": 253,
+    "name": "Magnetic graphyne: a versatile two-dimensional carbon allotrope",
+    "route": "新碳相/纯碳拓扑",
+    "category": "纯碳",
+    "sourceWeight": "Nanoscale / 文献来源",
+    "source": "https://doi.org/10.1039/d6nr01320a",
+    "novelty": 5,
+    "evidence": 5,
+    "transfer": 4,
+    "access": 2,
+    "blank": 5,
+    "innovation": "云端自动检索到的高权重来源候选。题名指向 新碳相/纯碳拓扑，建议优先核查结构表征与合成可重复性。",
+    "hypothesis": "新碳相或纯碳拓扑可能提供非常规 *OOH 吸附位点、曲率/应变或非六元环效应，适合做二电子 ORR 的跨方向验证。",
+    "experiment": "先按原文路线确认样品可得性；若样品难获取，寻找同结构低门槛替代模型并进行 RRDE 快速筛选。",
+    "tests": "XPS/Raman/TEM/BET 或原文关键结构证据；RRDE；H2O2 化学定量；H2O2 分解/歧化测试。",
+    "risk": "该条目由自动检索加入，进入正式实验前需要人工复核全文、样品纯度和二电子 ORR 相关性。",
+    "action": "自动新增，人工复核"
+  },
+  {
+    "priority": "P0",
+    "rank": 254,
+    "name": "2D Carbon Allotrope DOD-Graphene for High-Performance Anode in Sodium-Ion Batteries",
+    "route": "新碳相/纯碳拓扑",
+    "category": "纯碳",
+    "sourceWeight": "ACS Applied Energy Materials / 文献来源",
+    "source": "https://doi.org/10.1021/acsaem.6c03115",
+    "novelty": 5,
+    "evidence": 5,
+    "transfer": 4,
+    "access": 2,
+    "blank": 5,
+    "innovation": "云端自动检索到的高权重来源候选。题名指向 新碳相/纯碳拓扑，建议优先核查结构表征与合成可重复性。",
+    "hypothesis": "新碳相或纯碳拓扑可能提供非常规 *OOH 吸附位点、曲率/应变或非六元环效应，适合做二电子 ORR 的跨方向验证。",
+    "experiment": "先按原文路线确认样品可得性；若样品难获取，寻找同结构低门槛替代模型并进行 RRDE 快速筛选。",
+    "tests": "XPS/Raman/TEM/BET 或原文关键结构证据；RRDE；H2O2 化学定量；H2O2 分解/歧化测试。",
+    "risk": "该条目由自动检索加入，进入正式实验前需要人工复核全文、样品纯度和二电子 ORR 相关性。",
+    "action": "自动新增，人工复核"
+  },
+  {
+    "priority": "P0",
+    "rank": 255,
+    "name": "A Molecular Pillaring Strategy for Porous Fullerene Frameworks",
+    "route": "新碳相/纯碳拓扑",
+    "category": "纯碳",
+    "sourceWeight": "Carbon Reports / 文献来源",
+    "source": "https://doi.org/10.7209/carbon.050410",
+    "novelty": 5,
+    "evidence": 5,
+    "transfer": 4,
+    "access": 2,
+    "blank": 5,
+    "innovation": "云端自动检索到的高权重来源候选。题名指向 新碳相/纯碳拓扑，建议优先核查结构表征与合成可重复性。",
+    "hypothesis": "新碳相或纯碳拓扑可能提供非常规 *OOH 吸附位点、曲率/应变或非六元环效应，适合做二电子 ORR 的跨方向验证。",
+    "experiment": "先按原文路线确认样品可得性；若样品难获取，寻找同结构低门槛替代模型并进行 RRDE 快速筛选。",
+    "tests": "XPS/Raman/TEM/BET 或原文关键结构证据；RRDE；H2O2 化学定量；H2O2 分解/歧化测试。",
+    "risk": "该条目由自动检索加入，进入正式实验前需要人工复核全文、样品纯度和二电子 ORR 相关性。",
+    "action": "自动新增，人工复核"
+  },
+  {
+    "priority": "P1",
+    "rank": 256,
+    "name": "A Novel Metal‐Hydrogen‐Bonded Organic Framework (M‐HOF) Cathode Material for High‐Performance...",
+    "route": "HOF 衍生碳/氢键有机框架前驱体",
+    "category": "HOF 衍生碳",
+    "sourceWeight": "Angewandte Chemie / 高评价期刊",
+    "source": "https://doi.org/10.1002/ange.1182005",
+    "novelty": 5,
+    "evidence": 3,
+    "transfer": 3,
+    "access": 2,
+    "blank": 5,
+    "innovation": "云端自动检索到的高权重来源候选。题名指向 HOF 衍生碳/氢键有机框架前驱体，建议优先核查结构表征与合成可重复性。",
+    "hypothesis": "HOF 的可逆氢键和晶态孔道可能提供低金属、轻元素分布可调的碳前驱体，是 COF/MOF 之外的前沿空白方向。",
+    "experiment": "先按原文路线确认样品可得性；若样品难获取，寻找同结构低门槛替代模型并进行 RRDE 快速筛选。",
+    "tests": "XPS/Raman/TEM/BET 或原文关键结构证据；RRDE；H2O2 化学定量；H2O2 分解/歧化测试。",
+    "risk": "该条目由自动检索加入，进入正式实验前需要人工复核全文、样品纯度和二电子 ORR 相关性。",
+    "action": "自动新增，人工复核"
   }
 ];
 
 window.CARBON_FEED_META = {
   "cadence": "每天一次",
-  "updatedAt": "2026-11-30 06:42 Asia/Shanghai",
+  "updatedAt": "2026-12-01 14:56 Asia/Shanghai",
   "sourcePolicy": "三大顶刊、三大顶刊子刊、Nature Index 来源、高评价材料/催化期刊、先进实验室新闻、科学报道和前沿碳材料公司产品",
-  "lastRunSummary": "候选材料本轮无新增；已发表文献本轮无新增"
+  "lastRunSummary": "候选材料新增 4 条，目标大于 10 条/日；已发表文献本轮无新增"
 };
 
 window.CARBON_SOURCE_DETAILS = {
@@ -6812,6 +6892,34 @@ window.CARBON_SOURCE_DETAILS = {
     "year": "2026",
     "title": "Graphene oxide carbon nanomaterial for sustainable agriculture: Synthesis, soil health, nutrient management and saline water remediation",
     "link": "https://doi.org/10.14719/pst.16607"
+  },
+  "Magnetic graphyne: a versatile two-dimensional carbon allotrope": {
+    "kind": "文献",
+    "venue": "Nanoscale",
+    "year": "2026",
+    "title": "Magnetic graphyne: a versatile two-dimensional carbon allotrope",
+    "link": "https://doi.org/10.1039/d6nr01320a"
+  },
+  "2D Carbon Allotrope DOD-Graphene for High-Performance Anode in Sodium-Ion Batteries": {
+    "kind": "文献",
+    "venue": "ACS Applied Energy Materials",
+    "year": "2026",
+    "title": "2D Carbon Allotrope DOD-Graphene for High-Performance Anode in Sodium-Ion Batteries",
+    "link": "https://doi.org/10.1021/acsaem.6c03115"
+  },
+  "A Molecular Pillaring Strategy for Porous Fullerene Frameworks": {
+    "kind": "文献",
+    "venue": "Carbon Reports",
+    "year": "2026",
+    "title": "A Molecular Pillaring Strategy for Porous Fullerene Frameworks",
+    "link": "https://doi.org/10.7209/carbon.050410"
+  },
+  "A Novel Metal‐Hydrogen‐Bonded Organic Framework (M‐HOF) Cathode Material for High‐Performance...": {
+    "kind": "文献",
+    "venue": "Angewandte Chemie",
+    "year": "2026",
+    "title": "A Novel Metal‐Hydrogen‐Bonded Organic Framework (M‐HOF) Cathode Material for High‐Performance Lithium–Sulfur Batteries",
+    "link": "https://doi.org/10.1002/ange.1182005"
   }
 };
 
