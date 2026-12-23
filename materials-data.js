@@ -5123,9 +5123,9 @@ window.CARBON_MATERIALS = [
 
 window.CARBON_FEED_META = {
   "cadence": "每天一次",
-  "updatedAt": "2026-12-23 05:31 Asia/Shanghai",
+  "updatedAt": "2026-12-24 05:22 Asia/Shanghai",
   "sourcePolicy": "三大顶刊、三大顶刊子刊、Nature Index 来源、高评价材料/催化期刊、先进实验室新闻、科学报道和前沿碳材料公司产品",
-  "lastRunSummary": "候选材料本轮无新增；已发表文献本轮无新增"
+  "lastRunSummary": "候选材料本轮无新增；已发表 2e ORR 碳文献新增 1 条，目标大于 30 条/日"
 };
 
 window.CARBON_SOURCE_DETAILS = {
@@ -9848,6 +9848,20 @@ window.CARBON_2E_ORR_LITERATURE = [
     "relevance": "已发表 MOF/ZIF 衍生碳用于 ORR，常偏 4e 或燃料电池方向；用于 2e ORR 时需重点排查 H2O2 分解。",
     "doi": "10.1149/ma2017-02/35/1549",
     "link": "https://doi.org/10.1149/ma2017-02/35/1549",
+    "sourceKind": "文献"
+  },
+  {
+    "status": "已发表 2e ORR",
+    "year": 2026,
+    "venue": "Chinese Journal of Structural Chemistry",
+    "title": "Optimizing *OOH binding on oxygen and sulfur co-doped nitrogenous carbon nanofibers for H2O2 electrosynthesis",
+    "material": "Optimizing *OOH binding on oxygen and sulfur co-doped nitrogenous carbon nanofibers",
+    "materialType": "N 掺杂碳",
+    "catalystClass": "氮位点调控碳",
+    "reaction": "2e ORR to H2O2",
+    "relevance": "已发表 N 掺杂碳用于二电子 ORR/H2O2，可作为氮位点和碳缺陷耦合路线的已做参照。",
+    "doi": "10.1016/j.cjsc.2026.101180",
+    "link": "https://doi.org/10.1016/j.cjsc.2026.101180",
     "sourceKind": "文献"
   }
 ];
